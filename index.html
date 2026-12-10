@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover beautiful perfumes, body sprays, fragrance oils and scented gifts at Scent Affair.">
+
+    <title>Scent Affair | Fragrance Collection</title>
+    
+  <style>  
+          
+       * {  
+    box-sizing: border-box;  
+}  
+  
+html {  
+    scroll-behavior: smooth;  
+}  
+  
+body {  
+    background-color: #F7F1E8;  
+    color: #171412;  
+    font-family: Arial, sans-serif;  
+    margin: 0;  
+}  
+  
+header {  
+    background-color: #171412;  
+    display: flex;  
+    justify-content: space-between;  
+    align-items: center;  
+    width: 100%;  
+    height: 75px;  
+    padding: 0 25px;  
+    position: fixed;  
+    top: 0;  
+    left: 0;  
+    z-index: 1000;  
+}  
+  
+#logo {  
+    width: 75px;  
+    height: 75px;  
+    object-fit: contain;  
+}  
+  
+nav {  
+    display: flex;  
+    align-items: center;  
+    gap: 25px;  
+}  
+  
+nav a {  
+    color: #F7F1E8;  
+    text-decoration: none;  
+    font-size: 14px;  
+    font-weight: bold;  
+    transition: color 0.3s ease;  
+}  
+  
+nav a:hover {  
+    color: #C6A15B;  
+}  
+  
+  
+main {  
+    padding-top: 75px;  
+}  
+  
+#home {  
+    background-color: #F7F1E8;  
+    padding: 50px 30px;  
+    text-align: center;  
+}  
+  
+#home h1 {  
+    color: #171412;  
+    font-size: 25px;  
+    font-family: monospace, Tahoma;  
+    font-weight: bold;  
+    text-align: center;  
+}  
+  
+.parent {  
+    max-width: 700px;  
+    margin: 20px auto;  
+}  
+  
+.intro {  
+    color: #594735;  
+    font-size: 16px;  
+    font-weight: bold;  
+    line-height: 1.5;  
+    text-align: center;  
+}  
+  
+#image {  
+    width: 300px;  
+    max-width: 100%;  
+    height: auto;  
+    padding: 10px;  
+    border-radius: 12px;  
+}  
+  
+#services {  
+    background-color: #FFFFFF;  
+    padding: 65px 20px;  
+}  
+  
+.container {  
+    max-width: 1000px;  
+    margin: 0 auto;  
+}  
+          
+#services h2 {  
+    color: #171412;  
+    font-family: fantasy, serif;  
+    font-size: 25px;  
+    text-align: center;  
+}  
+  
+  
+#services p {  
+    color: #594735;  
+    line-height: 2.0;  
+    font-size: 16px;  
+    font-weight: bold;  
+}  
+  
+#services ul {  
+    list-style: disc inside;  
+    padding: 20px;  
+    margin: auto;  
+}  
+  
+#services li {  
+  background-color: #F7F1E8;  
+  padding: 25px;  
+  margin-bottom: 50px;  
+  border-radius: 15px;  
+}          
+          
+  
+#pricing {  
+    background-color: #F7F1E8;  
+    padding: 60px 25px;  
+    text-align: center;  
+}  
+  
+#pricing h2 {  
+    color: #171412;  
+    font-family: fantasy, serif;  
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 35px;
+      
+}  
+          
+.box {  
+    max-width: 700px;  
+    margin: 30px auto;  
+    padding: 25px;  
+}  
+  
+  
+.product {  
+    background-color: #FFFFFF;  
+    padding: 30px 20px;  
+    border: 1px solid #E4D1A3;  
+    border-radius: 12px;  
+    margin: 0;  
+}  
+  
+.product h3 {  
+    color: #171412;  
+    font-family: fantasy, serif;  
+    font-size: 20px;  
+}  
+  
+.price {  
+    color: #171412;  
+    font-size: 25px;  
+    font-weight: bold;  
+}  
+  
+.product ul {  
+    list-style: disc inside;  
+    padding: 5px;  
+}  
+  
+.product li {  
+    list-style: disc inside;  
+    padding: 5px;  
+    }  
+      
+  
+.product-container {  
+    display: grid;  
+    grid-template-columns: repeat(3, minmax(0, 1fr));  
+    gap: 15px;  
+}  
+  
+#contact {  
+    background-color: #171412;  
+    color: #F7F1E8;  
+    padding: 60px 25px;  
+    text-align: center;  
+}  
+  
+#contact h2 {  
+    font-size: 25px;  
+    font-family: fantasy, serif;  
+    color: #FFFFFF;  
+    margin-bottom: 30px;  
+}  
+      
+#contact a {  
+    color: #F7F1E8;  
+    text-decoration: none;  
+    font-size: 16px;  
+    font-weight: bold;  
+    transition: color 0.3s ease;  
+}  
+  
+#contact a:hover {  
+    color: #C6A15B;  
+}  
+  
+.contact {  
+    font-size: 15px;  
+    line-height: 1.8;  
+    color: #F7F1E8;  
+    margin: 12px 0;  
+}  
+      
+footer {  
+    background-color: #F7F1E8;  
+    color: #171412;  
+    text-align: center;  
+    padding: 10px;  
+    font-size: 15px;  
+    font-family: sans-serif;
+    line-height: 1.7;
+}      
+      
+    @media (max-width: 600px) {  
+    .product-container {  
+        grid-template-columns: 1fr;  
+    }  
+}  
+      
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Scent Affair brand logo" id="logo">
+
+       <nav>
+    <a href="#home" accesskey="h">HOME</a>
+    <a href="#services" accesskey="s">SERVICES</a>
+    <a href="#pricing" accesskey="p">PRICING</a>
+</nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+
+            <h1>@Scent Affair</h1>
+
+            <div class="parent">
+                <p class="intro">
+                    We offer a beautiful collection of perfumes, body sprays,
+                    fragrance oils and scented essentials to complement your
+                    personality and lifestyle.
+                </p>
+            </div>
+
+            <img src="flyer.jpg" alt="Scent Affair business flyer" id="image">
+
+            <div class="parent">
+                <p class="intro">
+                    We don't just offer fragrances; we help you make every
+                    moment memorable with scents that speak for you.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section id="services">
+
+            <div class="container">
+
+                <h2>What We Do?</h2>
+
+                <p>
+                    Scent Affair is a fragrance brand dedicated to bringing
+                    you beautiful scents and scented essentials for different
+                    personalities, preferences and occasions.
+
+                    From captivating perfumes to refreshing body sprays
+                    and fragrance oils, we offer a variety of options to
+                    help you discover your signature scent.
+                </p>
+
+                <h2>OUR SERVICES</h2>
+
+                <ul>
+                    <li>
+                        <strong>01. Perfumes</strong>
+                        <p>
+                            Discover captivating fragrances for everyday
+                            wear and special occasions.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>02. Body Sprays</strong>
+                        <p>
+                            Enjoy refreshing scents that complement
+                            your everyday routine.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>03. Fragrance Oils</strong>
+                        <p>
+                            Explore beautiful fragrance oils for those
+                            who appreciate concentrated scents.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>04. Scented Gifts</strong>
+                        <p>
+                            Make special moments memorable with
+                            thoughtfully selected fragrance gifts.
+                        </p>
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <section id="pricing">
+
+            <h2>Our Fragrance Packages</h2>
+
+            <div class="box">
+
+                <p>
+                    Explore our carefully selected fragrance packages.
+                    Whether you're looking for something simple, elegant
+                    or luxurious, there's an option for you.
+                </p>
+
+    
+            </div>
+
+<div class="product-container">
+    
+            <div class="product">
+
+                <h3>CLASSIC AFFAIR PACKAGE</h3>
+
+                <p class="price">₦15,000</p>
+
+                <ul>
+                    <li>Perfume ✔</li>
+                    <li>Body Spray ✔</li>
+                    <li>Fragrance Oil ✘</li>
+                    <li>Gift Packaging ✘</li>
+                </ul>
+
+            </div>
+
+
+            <div class="product">
+
+                <h3>SIGNATURE AFFAIR PACKAGE</h3>
+
+                <p class="price">₦25,000</p>
+
+                <p>MOST POPULAR</p>
+
+                <ul>
+                    <li>Perfume ✔</li>
+                    <li>Body Spray ✔</li>
+                    <li>Fragrance Oil ✔</li>
+                    <li>Gift Packaging ✘</li>
+                </ul>
+
+            </div>
+
+
+            <div class="product">
+
+                <h3>LUXE AFFAIR PACKAGE</h3>
+
+                <p class="price">₦40,000</p>
+
+                <ul>
+                    <li>Premium Perfume Selection ✔</li>
+                    <li>Body Spray ✔</li>                     <li>Fragrance Oil ✔</li>
+                    <li>Gift Packaging ✔</li>
+                </ul>
+
+            </div>
+
+</div>
+
+        </section>
+
+
+        <section id="contact">
+
+            <h2>REACH US VIA</h2>
+
+            <p class="contact">
+    Email: <a href="mailto:aishahebunoluwa@gmail.com">aishahebunoluwa@gmail.com</a>
+</p>
+            
+            <p class="contact">Phone: 09119141442</p>
+
+            <p class="contact">Address: 14, Isolu Cele, Isolu Street, Off Alabata Rd. ABEOKUTA, NIGERIA.</p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        Copyright © 2026 All rights reserved |
+        This template is made with 🤍 by Her Luminance.
+
+    </footer>
+
+</body>
+</html>
